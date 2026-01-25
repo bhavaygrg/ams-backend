@@ -23,6 +23,7 @@ public class RoleEntity {
     @Column(name = "role_name", nullable = false, unique = true, length = 50)
     private String roleName;
 
+    @Column(name = "description", nullable = false)
     private String description;
 
     @Column(name = "created_at", updatable = false)

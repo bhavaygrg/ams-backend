@@ -29,6 +29,7 @@ public class UserProfileEntity {
     @Column(name = "last_name", nullable = false, length = 100)
     private String lastName;
 
+    @Column(name = "date_of_birth", nullable = false)
     private LocalDate dateOfBirth;
 
     @Column(length = 20)
@@ -40,6 +41,7 @@ public class UserProfileEntity {
     @Column(name = "passport_number", length = 50)
     private String passportNumber;
 
+    @Column(name = "passport_expiry")
     private LocalDate passportExpiry;
 
     @Column(name = "profile_picture_url")
