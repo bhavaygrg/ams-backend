@@ -46,7 +46,7 @@ public class RefreshTokenEntity {
     @Builder.Default
     private boolean isRevoked = false;
 
-    @Column(name = "expires_at", nullable = false)
+    @Column(name = "created_at", nullable = false, updatable = false)  // ✅ FIXED: created_at column
     private Instant createdAt;
 
     @PrePersist
